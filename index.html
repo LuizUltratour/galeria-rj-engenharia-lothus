@@ -13,7 +13,7 @@
     :root {
       /* Lothus — tema verde-petróleo imersivo.
          --bg = fundo marrom (primária) · --dark = foreground claro (secundária) · --accent = secundária usada em destaque/estado ativo */
-      --bg: #08383B;             /* verde-petróleo principal — cor primária */
+      --bg: #131512;             /* verde-petróleo principal — cor primária */
       --surface: #0E4548;        /* superfície de card (marrom +luz) */
       --surface-2: #165457;      /* superfície elevada / hover */
       --dark: #F2EBDD;           /* foreground / texto principal — cor secundária */
@@ -33,7 +33,7 @@
     html, body {
       height: 100%;
       overflow: hidden;
-      background: var(--bg) url(assets/bg.png) center / cover no-repeat fixed;
+      background: var(--bg);
       color: var(--dark);
       font-family: var(--font-sans);
     }
@@ -448,7 +448,7 @@
       position: absolute;
       bottom: 14px; left: 14px;
       padding: 4px 12px;
-      background: rgba(8,56,59,0.82);
+      background: rgba(19,21,18,0.82);
       color: var(--dark);
       font-size: 9.5px;
       font-weight: 500;
@@ -521,7 +521,7 @@
       z-index: 9000;
       display: flex;
       flex-direction: column;
-      background: rgba(8,56,59,0.98);
+      background: rgba(19,21,18,0.98);
       opacity: 0;
       pointer-events: none;
       transition: opacity 0.3s ease;
